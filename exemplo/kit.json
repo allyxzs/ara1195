@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Sterile gauze",
+      "qty": 10,
+      "min_qty": 6,
+      "expires_days": 180
+    },
+    {
+      "name": "Adhesive bandages",
+      "qty": 4,
+      "min_qty": 10,
+      "expires_days": 90
+    },
+    {
+      "name": "Antiseptic wipes",
+      "qty": 12,
+      "min_qty": 8,
+      "expires_days": 20
+    },
+    {
+      "name": "Elastic bandage",
+      "qty": 2,
+      "min_qty": 2,
+      "expires_days": 400
+    },
+    {
+      "name": "Disposable gloves",
+      "qty": 0,
+      "min_qty": 4,
+      "expires_days": 60
+    },
+    {
+      "name": "Saline solution",
+      "qty": 1,
+      "min_qty": 2,
+      "expires_days": -5
+    }
+  ]
+}
